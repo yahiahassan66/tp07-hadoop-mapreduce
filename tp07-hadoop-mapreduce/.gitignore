@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+*.tmp
+campus_events_10000.csv
+output/wordcount-output/
+output/department-counts/
+output/event-type-counts/
+output/late-checkins/
